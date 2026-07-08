@@ -3,488 +3,506 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Cristina Riobello Suárez, PhD – CV</title>
-  <meta name="description" content="Curriculum Vitae — Bioinformatician & Molecular Biologist" />
+  <title>Cristina Riobello Suárez, PhD — CV</title>
+  <meta name="description" content="Curriculum Vitae — Computational & Molecular Biologist. Alternative splicing, RNA-binding proteins and multi-omics." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #0c1017;
-      --surface: #131921;
-      --surface-2: #19202c;
-      --text: #e8ecf2;
-      --text-dim: #8795a8;
-      --accent-1: #26d9b6;
-      --accent-2: #ff6b6b;
-      --accent-3: #ffd166;
-      --accent-4: #a78bfa;
-      --gradient-bar: linear-gradient(90deg, #26d9b6, #a78bfa, #ff6b6b, #ffd166);
-      --border: rgba(255,255,255,.06);
-      --glow-teal: rgba(38,217,182,.15);
-      --serif: 'Playfair Display', Georgia, serif;
-      --sans: 'Outfit', system-ui, sans-serif;
-      --radius: 16px;
-      --shadow: 0 8px 40px rgba(0,0,0,.4);
+    :root{
+      --paper:#F5F5F0; --panel:#EFEFE9; --ink:#18211D; --ink-2:#4C534E; --ink-3:#868C86;
+      --rule:#DEDED6; --green:#1E6E5B; --green-ink:#155646; --green-soft:rgba(30,110,91,.09);
+      --amber:#B26A32;
+      --base-a:#4F978B; --base-c:#B98240; --base-g:#6C7BA0; --base-t:#A6595A;
+      --serif:'Fraunces',Georgia,serif; --sans:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+      --maxw:1060px;
     }
-    .light {
-      --bg: #f5f3ef;
-      --surface: #ffffff;
-      --surface-2: #faf9f6;
-      --text: #1a1d23;
-      --text-dim: #6b7280;
-      --border: rgba(0,0,0,.07);
-      --glow-teal: rgba(38,217,182,.1);
-      --shadow: 0 8px 40px rgba(0,0,0,.06);
+    html.dark{
+      --paper:#0E1512; --panel:#151E19; --ink:#E7E9E2; --ink-2:#AEB5AC; --ink-3:#79817A;
+      --rule:rgba(255,255,255,.085); --green:#5FBFA4; --green-ink:#5FBFA4; --green-soft:rgba(95,191,164,.11);
+      --amber:#D2955A;
+      --base-a:#6BB3A6; --base-c:#CF9A56; --base-g:#8B99BB; --base-t:#C0797A;
     }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: var(--sans); background: var(--bg); color: var(--text); line-height: 1.6; overflow-x: hidden; }
-    a { color: var(--accent-1); text-decoration: none; transition: .2s; }
-    a:hover { color: var(--accent-3); }
-    ul { list-style: none; }
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;font-size:15px}
+    a{color:var(--green-ink);text-decoration:none}
+    a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+    ul{list-style:none}
+    ::selection{background:var(--green-soft)}
+    :focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:2px}
 
-    /* Background orbs */
-    .bg-orbs { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-    .bg-orbs .orb { position: absolute; border-radius: 50%; filter: blur(100px); opacity: .35; animation: orbFloat 20s ease-in-out infinite alternate; }
-    .light .bg-orbs .orb { opacity: .18; }
-    .orb-1 { width: 600px; height: 600px; background: var(--accent-1); top: -150px; right: -100px; }
-    .orb-2 { width: 500px; height: 500px; background: var(--accent-2); bottom: -200px; left: -150px; animation-delay: -7s; }
-    .orb-3 { width: 400px; height: 400px; background: var(--accent-4); top: 40%; left: 50%; animation-delay: -14s; }
-    @keyframes orbFloat {
-      0% { transform: translate(0,0) scale(1); }
-      33% { transform: translate(30px,-40px) scale(1.05); }
-      66% { transform: translate(-20px,30px) scale(.95); }
-      100% { transform: translate(10px,-10px) scale(1.02); }
+    .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+    /* Reveal (motion, gated on preference) */
+    .rise{opacity:1}
+    @media (prefers-reduced-motion:no-preference){
+      .rise{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+      @keyframes rise{to{opacity:1;transform:none}}
     }
 
-    .container { max-width: 1120px; margin: 0 auto; padding: 40px 24px 72px; position: relative; z-index: 1; }
+    /* ---- Masthead ---- */
+    header.top{padding:56px 0 0}
+    .masthead{display:flex;align-items:flex-start;gap:26px}
+    .mono-kick{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green-ink)}
+    .name{font-family:var(--serif);font-weight:500;font-size:clamp(32px,5.4vw,52px);line-height:1.02;letter-spacing:-.015em;margin:10px 0 0}
+    .name b{font-weight:600}
+    .about-lead{font-size:14.5px;color:var(--ink-2);line-height:1.72;margin-top:16px;max-width:62ch}
+    .about-lead b{color:var(--ink);font-weight:600}
+    .about-ic{width:44px;height:22px;stroke:var(--green);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:-6px;margin-right:9px}
+    .contact{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-family:var(--mono);font-size:12.5px}
+    .contact a,.contact span{color:var(--ink-2);display:inline-flex;align-items:center;gap:6px}
+    .contact a:hover{color:var(--green-ink);text-decoration:none}
+    .contact .dot{color:var(--ink-3)}
 
-    /* Top gradient bar */
-    .topbar { height: 3px; background: var(--gradient-bar); background-size: 300% 100%; animation: shimmer 6s ease-in-out infinite; position: fixed; top: 0; left: 0; right: 0; z-index: 100; }
-    @keyframes shimmer { 0%,100%{background-position:0% 50%} 50%{background-position:100% 50%} }
+    .portrait{flex-shrink:0;width:96px;height:112px;border:1px solid var(--rule);background:var(--panel);
+      display:grid;place-items:center;position:relative;overflow:hidden}
+    .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .portrait .mono-init{font-family:var(--serif);font-weight:500;font-size:34px;color:var(--green-ink)}
 
-    /* Hero */
-    .hero { display: grid; grid-template-columns: auto 1fr auto; gap: 28px; align-items: center; margin-bottom: 40px; padding-top: 20px; animation: fadeUp .8s ease-out both; }
-    @keyframes fadeUp { from { opacity:0; transform:translateY(24px); } to { opacity:1; transform:translateY(0); } }
-    .avatar-wrap { position: relative; width: 100px; height: 100px; }
-    .avatar-wrap::before { content:''; position:absolute; inset:-4px; border-radius:22px; background:var(--gradient-bar); background-size:300% 300%; animation:shimmer 4s ease-in-out infinite; z-index:0; }
-    .avatar { position:relative; z-index:1; width:100px; height:100px; border-radius:18px; object-fit:cover; border:3px solid var(--bg); }
-    .hero-info h1 { font-family:var(--serif); font-size:clamp(28px,4vw,38px); font-weight:700; line-height:1.15; }
-    .hero-info h1 span { background:var(--gradient-bar); background-size:200% auto; -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; animation:shimmer 5s ease-in-out infinite; }
-    .hero-subtitle { color:var(--text-dim); font-size:15px; margin-top:4px; }
-    .hero-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-    .hero-tag { font-size:12px; padding:5px 12px; border:1px solid var(--border); border-radius:999px; color:var(--text-dim); background:var(--surface); transition:.25s; }
-    .hero-tag:hover { border-color:var(--accent-1); color:var(--accent-1); box-shadow:0 0 16px var(--glow-teal); }
-    .hero-actions { display:flex; gap:10px; align-items:center; flex-shrink:0; }
-    .btn { font-family:var(--sans); font-size:14px; font-weight:600; padding:10px 18px; border-radius:12px; border:none; cursor:pointer; transition:.25s; }
-    .btn:hover { transform:translateY(-2px); }
-    .btn-accent { background:linear-gradient(135deg,#26d9b6,#1ba898); color:#0c1017; box-shadow:0 4px 24px var(--glow-teal); }
-    .btn-ghost { background:var(--surface); color:var(--text); border:1px solid var(--border); }
-    .btn-ghost:hover { border-color:var(--accent-1); }
+    .theme{position:fixed;top:18px;right:18px;z-index:20;font-family:var(--mono);font-size:11px;letter-spacing:.1em;
+      text-transform:uppercase;color:var(--ink-2);background:var(--paper);border:1px solid var(--rule);
+      padding:7px 11px;border-radius:2px;cursor:pointer}
+    .theme:hover{color:var(--green-ink);border-color:var(--green)}
 
-    /* Stats */
-    .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:22px; animation:fadeUp .8s ease-out .15s both; }
-    @media (max-width:600px) { .stats { grid-template-columns:repeat(2,1fr); } }
-    .stat-card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px 16px; text-align:center; transition:.3s; position:relative; overflow:hidden; }
-    .stat-card:hover { transform:translateY(-3px); }
-    .stat-card::after { content:''; position:absolute; bottom:0; left:0; right:0; height:3px; }
-    .stat-card:nth-child(1)::after { background:var(--accent-1); }
-    .stat-card:nth-child(2)::after { background:var(--accent-2); }
-    .stat-card:nth-child(3)::after { background:var(--accent-3); }
-    .stat-card:nth-child(4)::after { background:var(--accent-4); }
-    .stat-num { font-family:var(--serif); font-size:32px; font-weight:700; line-height:1; }
-    .stat-card:nth-child(1) .stat-num { color:var(--accent-1); }
-    .stat-card:nth-child(2) .stat-num { color:var(--accent-2); }
-    .stat-card:nth-child(3) .stat-num { color:var(--accent-3); }
-    .stat-card:nth-child(4) .stat-num { color:var(--accent-4); }
-    .stat-label { font-size:12px; color:var(--text-dim); margin-top:4px; }
+    /* ---- Signature: coverage track ---- */
+    .track{margin:30px 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0}
+    .track-label{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;
+      letter-spacing:.08em;color:var(--ink-3);margin-bottom:6px}
+    .track svg{display:block;width:100%;height:46px}
 
-    /* Grid */
-    .grid { display:grid; grid-template-columns:1.5fr 1fr; gap:22px; align-items:start; }
-    @media (max-width:880px) {
-      .hero { grid-template-columns:1fr; text-align:center; justify-items:center; }
-      .hero-actions { justify-content:center; }
-      .hero-links { justify-content:center; }
-      .grid { grid-template-columns:1fr; }
+    /* ---- Metrics ---- */
+    .metrics{display:flex;flex-wrap:wrap;gap:0;margin:22px 0 4px;border-top:1px solid transparent}
+    .metric{padding-right:34px;margin-right:34px;border-right:1px solid var(--rule)}
+    .metric:last-child{border-right:none;margin-right:0;padding-right:0}
+    .metric .n{font-family:var(--mono);font-weight:600;font-size:26px;color:var(--ink);letter-spacing:-.02em}
+    .metric .l{font-size:12px;color:var(--ink-3);margin-top:1px}
+    @media (max-width:560px){.metric{padding-right:20px;margin-right:20px}}
+
+    /* ---- Layout ---- */
+    .grid{display:grid;grid-template-columns:1.62fr .95fr;gap:44px;margin-top:44px;align-items:start;padding-bottom:64px}
+    @media (max-width:860px){
+      .masthead{flex-direction:column-reverse;align-items:flex-start;gap:18px}
+      .grid{grid-template-columns:1fr;gap:0}
+      aside{margin-top:8px}
     }
 
-    /* Cards */
-    .card { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:26px; box-shadow:var(--shadow); position:relative; overflow:hidden; transition:transform .3s, box-shadow .3s; animation:fadeUp .8s ease-out both; }
-    .card:hover { transform:translateY(-3px); box-shadow:0 12px 48px rgba(0,0,0,.5); }
-    .light .card:hover { box-shadow:0 12px 48px rgba(0,0,0,.08); }
-    .card + .card { margin-top:20px; }
-    .card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--gradient-bar); background-size:300% 100%; opacity:0; transition:opacity .3s; }
-    .card:hover::before { opacity:1; }
-    .card-header { display:flex; align-items:center; gap:10px; margin-bottom:18px; }
-    .card-dot { width:10px; height:10px; border-radius:50%; flex-shrink:0; box-shadow:0 0 10px currentColor; }
-    .dot-teal { background:var(--accent-1); color:var(--accent-1); }
-    .dot-coral { background:var(--accent-2); color:var(--accent-2); }
-    .dot-gold { background:var(--accent-3); color:var(--accent-3); }
-    .dot-lavender { background:var(--accent-4); color:var(--accent-4); }
-    h2 { font-family:var(--serif); font-size:21px; font-weight:700; }
+    section.blk{padding:28px 0;border-top:1px solid var(--rule)}
+    section.blk:first-child{border-top:none;padding-top:6px}
+    aside section.blk:first-child{padding-top:28px;border-top:1px solid var(--rule)}
+    @media (max-width:860px){aside section.blk:first-child{border-top:1px solid var(--rule)}}
+
+    .blk-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .blk-head h2{font-family:var(--serif);font-weight:500;font-size:21px;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+    .blk-head h2 .ic{width:18px;height:18px;stroke:var(--green);fill:none;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+    .blk-count{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ink-3);text-transform:uppercase}
 
     /* Timeline */
-    .tl-item { position:relative; padding:16px 0 16px 24px; border-left:2px solid var(--border); }
-    .tl-item::before { content:''; position:absolute; left:-6px; top:22px; width:10px; height:10px; border-radius:50%; background:var(--accent-1); border:2px solid var(--bg); box-shadow:0 0 8px var(--glow-teal); transition:.3s; }
-    .tl-item:hover::before { background:var(--accent-3); box-shadow:0 0 12px rgba(255,209,102,.3); transform:scale(1.3); }
-    .tl-item:last-child { border-left-color:transparent; }
-    .tl-item h3 { font-size:15px; font-weight:600; line-height:1.4; }
-    .tl-meta { display:flex; gap:6px; flex-wrap:wrap; color:var(--text-dim); font-size:13px; margin-top:2px; }
-    .tl-meta span + span::before { content:'·'; margin-right:6px; }
-    .tl-list { margin-top:8px; display:flex; flex-direction:column; gap:5px; }
-    .tl-list li { font-size:13.5px; color:var(--text-dim); line-height:1.55; padding-left:14px; position:relative; }
-    .tl-list li::before { content:'▸'; position:absolute; left:0; color:var(--accent-1); font-size:11px; }
+    .tl{position:relative;padding-left:22px}
+    .tl::before{content:"";position:absolute;left:3px;top:6px;bottom:6px;width:1px;background:var(--rule)}
+    .tl-item{position:relative;padding:0 0 22px}
+    .tl-item:last-child{padding-bottom:0}
+    .tl-item::before{content:"";position:absolute;left:-22px;top:7px;width:7px;height:7px;border-radius:50%;
+      background:var(--paper);border:1px solid var(--ink-3)}
+    .tl-item.now::before{background:var(--green);border-color:var(--green)}
+    .tl-item h3{font-size:15px;font-weight:600;line-height:1.35}
+    .tl-meta{font-family:var(--mono);font-size:12px;color:var(--ink-3);margin-top:3px;letter-spacing:.01em}
+    .tl-item p{font-size:13.5px;color:var(--ink-2);line-height:1.62;margin-top:8px}
+    .tl-item ul{margin-top:8px;display:flex;flex-direction:column;gap:5px}
+    .tl-item ul li{font-size:13.5px;color:var(--ink-2);line-height:1.55;padding-left:15px;position:relative}
+    .tl-item ul li::before{content:"—";position:absolute;left:0;color:var(--green);font-family:var(--mono);font-size:12px}
+    .tl-item ul li.win{color:var(--ink)}
+    .tl-item ul li.win::before{content:"◆";color:var(--amber);font-family:var(--sans);font-size:10px;top:1px}
 
     /* Publications */
-    .pub { padding:14px 0; border-bottom:1px solid var(--border); transition:.2s; }
-    .pub:last-child { border-bottom:none; }
-    .pub:hover { padding-left:8px; }
-    .pub-title { font-size:14px; font-weight:500; line-height:1.55; }
-    .pub-authors { font-size:13px; color:var(--text-dim); margin-top:2px; }
-    .pub-journal { display:inline-block; font-size:12px; font-weight:600; padding:2px 8px; border-radius:6px; margin-top:4px; }
-    .pj-gold { background:rgba(255,209,102,.12); color:var(--accent-3); }
-    .pj-teal { background:rgba(38,217,182,.12); color:var(--accent-1); }
-    .pj-coral { background:rgba(255,107,107,.12); color:var(--accent-2); }
-    .pj-lavender { background:rgba(167,139,250,.12); color:var(--accent-4); }
+    .pub{padding:15px 0;border-top:1px solid var(--rule);position:relative}
+    .pub:first-of-type{border-top:none;padding-top:2px}
+    .pub-title{font-size:14.5px;font-weight:500;line-height:1.5;color:var(--ink)}
+    .pub-auth{font-size:13px;color:var(--ink-2);margin-top:3px}
+    .pub-auth b{color:var(--ink);font-weight:600}
+    .pub-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}
+    .pub-j{font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;color:var(--green-ink);text-transform:uppercase}
+    .pub-doi{font-family:var(--mono);font-size:11.5px;color:var(--ink-3)}
+    .fa{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);
+      border:1px solid var(--amber);border-radius:2px;padding:1px 5px}
 
-    /* Chips */
-    .chips { display:flex; flex-wrap:wrap; gap:7px; }
-    .chip { font-size:12.5px; padding:5px 11px; border-radius:999px; background:var(--surface-2); border:1px solid var(--border); color:var(--text-dim); transition:.25s; }
-    .chip:hover { border-color:var(--accent-1); color:var(--accent-1); box-shadow:0 0 12px var(--glow-teal); }
+    /* Projects / conferences / supervision compact rows */
+    .row{padding:12px 0;border-top:1px solid var(--rule)}
+    .row:first-of-type{border-top:none;padding-top:2px}
+    .row h3{font-size:14px;font-weight:600;line-height:1.4}
+    .row .m{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:3px;letter-spacing:.01em;
+      display:flex;flex-wrap:wrap;gap:4px 8px}
+    .tag{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);
+      border:1px solid var(--rule);border-radius:2px;padding:1px 6px;margin-top:5px;display:inline-block}
+    .tag.eu{color:var(--green-ink);border-color:var(--green)}
 
-    /* Badges */
-    .badges { display:flex; flex-wrap:wrap; gap:8px; }
-    .badge { font-size:12px; padding:5px 10px; border-radius:10px; font-weight:500; }
-    .badge-teal { background:rgba(38,217,182,.1); color:var(--accent-1); border:1px solid rgba(38,217,182,.2); }
-    .badge-coral { background:rgba(255,107,107,.1); color:var(--accent-2); border:1px solid rgba(255,107,107,.2); }
-    .badge-gold { background:rgba(255,209,102,.1); color:var(--accent-3); border:1px solid rgba(255,209,102,.2); }
+    .sup li{padding:10px 0;border-top:1px solid var(--rule);font-size:13.5px;color:var(--ink-2);line-height:1.5}
+    .sup li:first-child{border-top:none;padding-top:2px}
+    .deg{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.06em;color:var(--green-ink);margin-right:7px}
 
-    /* Sidebar items */
-    .sidebar-item { padding:12px 0; border-bottom:1px solid var(--border); }
-    .sidebar-item:last-child { border-bottom:none; }
-    .sidebar-item h3 { font-size:14px; font-weight:600; }
-    .si-meta { font-size:13px; color:var(--text-dim); margin-top:2px; }
-    .si-note { font-size:12.5px; color:var(--accent-1); font-style:italic; margin-top:2px; }
+    /* Aside */
+    .about{font-size:14px;color:var(--ink-2);line-height:1.72}
+    .about b{color:var(--ink);font-weight:600}
+    .edu{padding:12px 0;border-top:1px solid var(--rule)}
+    .edu:first-of-type{border-top:none;padding-top:2px}
+    .edu h3{font-size:13.5px;font-weight:600;line-height:1.35}
+    .edu .m{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:2px}
+    .edu .note{font-size:12px;color:var(--green-ink);margin-top:2px}
 
-    /* Awards */
-    .award { padding:10px 0; border-bottom:1px solid var(--border); }
-    .award:last-child { border-bottom:none; }
-    .award-name { font-size:14px; font-weight:600; }
-    .award-detail { font-size:12.5px; color:var(--text-dim); }
+    .chips{display:flex;flex-wrap:wrap;gap:6px}
+    .chip{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);border:1px solid var(--rule);
+      border-radius:2px;padding:3px 8px;background:var(--panel)}
+    .chip:hover{border-color:var(--green);color:var(--green-ink)}
 
-    /* Compact list */
-    .compact-list li { font-size:13.5px; color:var(--text-dim); line-height:1.55; padding:8px 0; border-bottom:1px solid var(--border); }
-    .compact-list li:last-child { border-bottom:none; }
-    .cl-label { display:inline-block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.05em; padding:2px 7px; border-radius:5px; margin-right:4px; }
-    .cl-phd { background:rgba(255,107,107,.12); color:var(--accent-2); }
-    .cl-msc { background:rgba(167,139,250,.12); color:var(--accent-4); }
-    .cl-bsc { background:rgba(255,209,102,.12); color:var(--accent-3); }
+    .award{padding:9px 0;border-top:1px solid var(--rule)}
+    .award:first-of-type{border-top:none;padding-top:2px}
+    .award .an{font-size:13.5px;font-weight:600;line-height:1.4}
+    .award .ad{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:1px}
+    .award.star .an::before{content:"◆ ";color:var(--amber);font-size:11px}
 
-    /* Projects */
-    .proj-item { padding:12px 0; border-bottom:1px solid var(--border); }
-    .proj-item:last-child { border-bottom:none; }
-    .proj-item h3 { font-size:14px; font-weight:600; line-height:1.4; }
-    .proj-meta { display:flex; gap:6px; flex-wrap:wrap; font-size:12.5px; color:var(--text-dim); margin-top:3px; }
-    .proj-meta span + span::before { content:'·'; margin-right:6px; }
-    .proj-badge { display:inline-block; font-size:11px; font-weight:600; padding:2px 7px; border-radius:5px; margin-top:3px; }
-    .pb-eu { background:rgba(38,217,182,.1); color:var(--accent-1); }
-    .pb-nat { background:rgba(167,139,250,.1); color:var(--accent-4); }
-    .pb-priv { background:rgba(255,209,102,.1); color:var(--accent-3); }
+    .net{padding:10px 0;border-top:1px solid var(--rule)}
+    .net:first-of-type{border-top:none;padding-top:2px}
+    .net .nn{font-size:13.5px;font-weight:600}
+    .net .nd{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-top:1px}
 
-    /* Conferences */
-    .conf-item { padding:10px 0; border-bottom:1px solid var(--border); }
-    .conf-item:last-child { border-bottom:none; }
-    .conf-item h3 { font-size:13.5px; font-weight:500; line-height:1.5; }
-    .conf-meta { font-size:12.5px; color:var(--text-dim); margin-top:2px; }
+    .langs{display:flex;flex-direction:column;gap:8px}
+    .lang{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .lang .lb{font-size:13.5px}
+    .lang .lv{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+    .lbar{height:2px;background:var(--rule);margin-top:4px}
+    .lbar span{display:block;height:100%;background:var(--green)}
 
-    /* Networks */
-    .net-item { display:flex; align-items:flex-start; gap:10px; padding:10px 0; border-bottom:1px solid var(--border); }
-    .net-item:last-child { border-bottom:none; }
-    .net-icon { width:8px; height:8px; border-radius:50%; margin-top:6px; flex-shrink:0; }
-    .net-name { font-size:14px; font-weight:600; }
-    .net-detail { font-size:12.5px; color:var(--text-dim); }
+    .more{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--green-ink);
+      background:none;border:none;cursor:pointer;padding:12px 0 0;display:inline-flex;gap:6px;align-items:center}
+    .more:hover{color:var(--ink)}
+    .fold{display:none}
+    .fold.open{display:block}
 
-    /* Toggle */
-    .toggle-btn { display:inline-flex; align-items:center; gap:5px; font-family:var(--sans); font-size:13px; font-weight:500; color:var(--accent-1); background:rgba(38,217,182,.06); border:1px solid rgba(38,217,182,.15); border-radius:8px; padding:6px 14px; cursor:pointer; margin-top:10px; transition:.25s; }
-    .toggle-btn:hover { background:rgba(38,217,182,.12); border-color:rgba(38,217,182,.3); }
-    .toggle-content { display:none; }
-    .toggle-content.open { display:block; }
+    footer{border-top:1px solid var(--rule);padding:22px 0 40px;font-family:var(--mono);font-size:11.5px;
+      color:var(--ink-3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+    footer a{color:var(--ink-3)}
+    footer a:hover{color:var(--green-ink)}
 
-    /* About */
-    .about-text { font-size:14px; color:var(--text-dim); line-height:1.75; }
-    .about-text strong { color:var(--text); font-weight:500; }
-
-    /* Stagger */
-    .stagger-1{animation-delay:.1s} .stagger-2{animation-delay:.2s} .stagger-3{animation-delay:.3s}
-    .stagger-4{animation-delay:.4s} .stagger-5{animation-delay:.5s} .stagger-6{animation-delay:.6s}
-    .stagger-7{animation-delay:.7s} .stagger-8{animation-delay:.8s} .stagger-9{animation-delay:.9s}
-    .stagger-10{animation-delay:1s}
-
-    /* Footer */
-    footer { margin-top:48px; text-align:center; font-size:13px; color:var(--text-dim); }
-    .foot-bar { height:2px; width:60px; margin:0 auto 12px; background:var(--gradient-bar); border-radius:2px; }
-
-    @media (max-width:600px) {
-      h1 { font-size:26px !important; }
-      .hero-actions { margin-left:0; width:100%; justify-content:center; }
+    @media print{
+      .theme,.more{display:none}
+      .fold{display:block!important}
+      body{background:#fff}
+      .track,.metrics{page-break-inside:avoid}
     }
   </style>
 </head>
 <body>
-  <div class="topbar"></div>
-  <div class="bg-orbs"><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+  <button class="theme" id="themeBtn" aria-label="Toggle colour theme">Dark</button>
 
-  <div class="container">
-
-    <!-- HERO -->
-    <div class="hero">
-      <div class="avatar-wrap">
-        <img class="avatar" src="IMG-20230714-WA0013.jpg" alt="Cristina Riobello Suárez" />
-      </div>
-      <div class="hero-info">
-        <h1>Cristina Riobello <span>Suárez</span>, PhD</h1>
-        <div class="hero-subtitle">Bioinformatician &amp; Molecular Biologist · Santiago de Compostela, Spain</div>
-        <div class="hero-links">
-          <a href="mailto:cristina.riobello@usc.es" class="hero-tag">cristina.riobello@usc.es</a>
-          <a href="https://www.linkedin.com/in/cristinarisu" class="hero-tag">LinkedIn</a>
-          <a href="https://orcid.org/0000-0002-8854-6854" class="hero-tag">ORCID</a>
-          <a href="https://www.scopus.com/authid/detail.uri?authorId=57184420600" class="hero-tag">Scopus</a>
+  <div class="wrap">
+    <!-- ===== MASTHEAD ===== -->
+    <header class="top rise">
+      <div class="masthead">
+        <div class="mh-text">
+          <div class="mono-kick">Computational &amp; Molecular Biology · Postdoctoral Researcher</div>
+          <h1 class="name">Cristina Riobello <b>Suárez</b>, PhD</h1>
+          <p class="about-lead"><svg class="about-ic" viewBox="0 0 44 22" aria-hidden="true"><path d="M8 3v6l-4.4 8.2A1.6 1.6 0 0 0 5 20h6a1.6 1.6 0 0 0 1.4-2.8L8 9V3"/><path d="M6.2 3h5.6"/><path d="M6 15h6"/><path d="M18 11h6"/><path d="M22 8l3 3-3 3"/><path d="M31 7l-3 4 3 4"/><path d="M40 7l3 4-3 4"/><path d="M37 5l-2 12"/></svg>Hi, I'm Cris. I trained at the bench and moved into bioinformatics during my PhD, so I'm as at home with a Western blot as with a count matrix. What drives me is how cells control their genes: <b>transcriptional and post-transcriptional regulation</b> across different diseases and biological contexts. More concretely, I work on <b>alternative splicing and RNA-binding proteins</b> in nerve, liver and cancer, build NGS and single-cell pipelines other people can reuse, and mentor students making the same wet-to-dry jump I did.</p>
+          <nav class="contact">
+            <a href="mailto:cristina.riobello@usc.es">cristina.riobello@usc.es</a>
+            <span class="dot">·</span>
+            <a href="https://www.linkedin.com/in/cristinarisu">LinkedIn</a>
+            <span class="dot">·</span>
+            <a href="https://orcid.org/0000-0002-8854-6854">ORCID 0000-0002-8854-6854</a>
+            <span class="dot">·</span>
+            <a href="https://www.scopus.com/authid/detail.uri?authorId=57184420600">Scopus</a>
+            <span class="dot">·</span>
+            <span>Santiago de Compostela, ES</span>
+          </nav>
+        </div>
+        <div class="portrait">
+          <span class="mono-init">CR</span>
+          <img src="IMG-20230714-WA0013.jpg" alt="Cristina Riobello Suárez"
+               onerror="this.style.display='none'">
         </div>
       </div>
-      <div class="hero-actions">
-        <button class="btn btn-ghost" onclick="document.body.classList.toggle('light')">☀︎ / ☾</button>
-        <a class="btn btn-accent" href="mailto:cristina.riobello@usc.es">Contact</a>
+
+      <!-- ===== SIGNATURE: coverage track (bars = selected publications / year) ===== -->
+      <div class="track" aria-hidden="true">
+        <div class="track-label"><span>coverage · selected publications / year</span><span>2015 — 2026</span></div>
+        <svg viewBox="0 0 1000 46" preserveAspectRatio="none" role="presentation">
+          <line x1="0" y1="45" x2="1000" y2="45" stroke="var(--rule)" stroke-width="1"/>
+          <!-- 12 years, heights from selected pubs: 19:1 20:1 21:3 23:1 24:3 26:1 -->
+          <g fill="var(--green)" opacity="0.85">
+            <rect x="8"   y="45" width="66" height="0"  rx="1"/>
+            <rect x="90"  y="45" width="66" height="0"  rx="1"/>
+            <rect x="172" y="45" width="66" height="0"  rx="1"/>
+            <rect x="254" y="45" width="66" height="0"  rx="1"/>
+            <rect x="336" y="33" width="66" height="12" rx="1"/>
+            <rect x="418" y="33" width="66" height="12" rx="1"/>
+            <rect x="500" y="9"  width="66" height="36" rx="1"/>
+            <rect x="582" y="45" width="66" height="0"  rx="1"/>
+            <rect x="664" y="33" width="66" height="12" rx="1"/>
+            <rect x="746" y="9"  width="66" height="36" rx="1"/>
+            <rect x="828" y="45" width="66" height="0"  rx="1"/>
+            <rect x="910" y="21" width="66" height="24" rx="1"/>
+          </g>
+          <!-- read/variant ticks in muted base colours: the only place A/C/G/T colour appears -->
+          <g>
+            <rect x="130" y="41" width="10" height="4" fill="var(--base-a)"/>
+            <rect x="360" y="41" width="10" height="4" fill="var(--base-c)"/>
+            <rect x="520" y="41" width="10" height="4" fill="var(--base-g)"/>
+            <rect x="690" y="41" width="10" height="4" fill="var(--base-t)"/>
+            <rect x="775" y="41" width="10" height="4" fill="var(--base-a)"/>
+            <rect x="935" y="41" width="10" height="4" fill="var(--base-g)"/>
+          </g>
+        </svg>
       </div>
-    </div>
 
-    <!-- STATS -->
-    <div class="stats">
-      <div class="stat-card"><div class="stat-num">24</div><div class="stat-label">Publications</div></div>
-      <div class="stat-card"><div class="stat-num">11</div><div class="stat-label">h-index</div></div>
-      <div class="stat-card"><div class="stat-num">~300</div><div class="stat-label">Citations</div></div>
-      <div class="stat-card"><div class="stat-num">12</div><div class="stat-label">Projects</div></div>
-    </div>
+      <!-- ===== METRICS ===== -->
+      <div class="metrics">
+        <div class="metric"><div class="n">25</div><div class="l">peer-reviewed papers</div></div>
+        <div class="metric"><div class="n">15</div><div class="l">h-index</div></div>
+        <div class="metric"><div class="n">~300</div><div class="l">citations</div></div>
+        <div class="metric"><div class="n">12</div><div class="l">funded projects</div></div>
+      </div>
+    </header>
 
-    <!-- GRID -->
+    <!-- ===== TWO-COLUMN BODY ===== -->
     <div class="grid">
       <main>
         <!-- EXPERIENCE -->
-        <div class="card stagger-1">
-          <div class="card-header"><div class="card-dot dot-teal"></div><h2>Experience</h2></div>
-          <div class="tl-item">
-            <h3>Postdoctoral Research Associate — CiMUS, Universidade de Santiago de Compostela</h3>
-            <div class="tl-meta"><span>2025 – Present</span><span>Gene Regulatory Control in Disease (Woodhoo Lab)</span></div>
-            <p style="font-size:13.5px;color:var(--text-dim);line-height:1.6;margin-top:8px;">Leading computational analyses and pipeline development across multi‑omics projects (RNA‑seq, scRNA‑seq, ChIP‑seq, proteomics) in Schwann cell biology, peripheral nerve tumors and liver disease. Coordinating the bioinformatics axis of two CiMUS laboratories and supervising MSc/PhD students.</p>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M8 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>Experience</h2></div>
+          <div class="tl">
+            <div class="tl-item now">
+              <h3>Postdoctoral Research Associate</h3>
+              <div class="tl-meta">CiMUS, Univ. Santiago de Compostela · Woodhoo Lab · 2025 — present</div>
+              <p>Lead computational analyses and pipeline development across multi-omics projects (RNA-seq, scRNA-seq, ChIP-seq, proteomics) in Schwann cell biology, peripheral nerve tumors and liver disease. Coordinate the bioinformatics axis of two CiMUS laboratories and supervise MSc/PhD students.</p>
+            </div>
+            <div class="tl-item">
+              <h3>Postdoctoral Fellow</h3>
+              <div class="tl-meta">Universidad de Oviedo · Margarita Salas Fellowship · 2023 — 2024</div>
+              <ul><li>Multi-omics integration and single-cell genomics on myelination and metabolic regulation.</li></ul>
+            </div>
+            <div class="tl-item">
+              <h3>Postdoctoral Research Associate</h3>
+              <div class="tl-meta">CiMUS, USC · Woodhoo Lab · 2021 — 2022</div>
+              <ul>
+                <li>Built the computational framework for transcriptional and post-transcriptional regulation in myelination and metabolic homeostasis.</li>
+                <li class="win">Best Poster Presentation Award, 1st CiMUS Symposium (Jul 2022).</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <h3>Predoctoral Researcher</h3>
+              <div class="tl-meta">ISPA-FINBA, Hermsen Lab · Head &amp; Neck Oncology, Oviedo · 2016 — 2021</div>
+              <p>Led bioinformatics and wet-lab studies on sinonasal cancer genomics: identified actionable mutations, characterised IDH-mutant carcinomas as a distinct entity, and demonstrated genomic stability in recurrent tumors.</p>
+            </div>
+            <div class="tl-item">
+              <h3>Research Stays Abroad</h3>
+              <div class="tl-meta">Germany · Czech Republic · Spain · 2016 — 2023</div>
+              <p>Uniklinik Köln (2020, 3 mo, EMBO Fellowship) · CEITEC Masaryk University, Brno (2016, 3 mo, Erasmus+) · Centre for Genomic Regulation, Barcelona (2023).</p>
+            </div>
           </div>
-          <div class="tl-item">
-            <h3>Postdoctoral Fellow — Universidad de Oviedo</h3>
-            <div class="tl-meta"><span>2023 – 2024</span><span>Margarita Salas Fellowship</span></div>
-            <ul class="tl-list"><li>Continued multi‑omics integration and single‑cell genomics research on myelination and metabolic regulation.</li></ul>
-          </div>
-          <div class="tl-item">
-            <h3>Postdoctoral Research Associate — CiMUS, USC</h3>
-            <div class="tl-meta"><span>2021 – 2022</span><span>Woodhoo Lab</span></div>
-            <ul class="tl-list"><li>Established computational framework for transcriptional and post‑transcriptional regulation in myelination and metabolic homeostasis.</li></ul>
-          </div>
-          <div class="tl-item">
-            <h3>Predoctoral Researcher — ISPA‑FINBA (Hermsen Lab)</h3>
-            <div class="tl-meta"><span>2016 – 2021</span><span>Head &amp; Neck Oncology, Oviedo</span></div>
-            <p style="font-size:13.5px;color:var(--text-dim);line-height:1.6;margin-top:8px;">Led bioinformatics and wet‑lab studies on sinonasal cancer genomics, identifying actionable mutations, characterising IDH‑mutant carcinomas as a distinct entity, and demonstrating genomic stability in recurrent tumors. Published 10+ first/co‑first author papers.</p>
-          </div>
-          <div class="tl-item">
-            <h3>Research Stays Abroad</h3>
-            <div class="tl-meta"><span>2016 – 2023</span><span>Germany · Czech Republic · Spain</span></div>
-            <p style="font-size:13.5px;color:var(--text-dim);line-height:1.6;margin-top:8px;">Uniklinik Köln (2020, 3 mo, EMBO Fellowship) · CEITEC Masaryk University, Brno (2016, 3 mo, Erasmus+) · Centro de Regulación Genómica, Barcelona (2023).</p>
-          </div>
-        </div>
+        </section>
 
         <!-- PUBLICATIONS -->
-        <div class="card stagger-3">
-          <div class="card-header"><div class="card-dot dot-coral"></div><h2>Selected Publications</h2></div>
-          <p style="font-size:13px;color:var(--text-dim);margin-bottom:16px;">24 peer‑reviewed publications · <a href="https://orcid.org/0000-0002-8854-6854">Full list on ORCID →</a></p>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/><path d="M9 12h6M9 16h6"/></svg>Selected Publications</h2><span class="blk-count">25 total · <a href="https://orcid.org/0000-0002-8854-6854">ORCID</a></span></div>
+
           <div class="pub">
-            <div class="pub-title">Lack of PCK1 in hepatic stellate cells causes liver fibrosis in MASLD by fueling TCA cycle and increasing glycolysis.</div>
-            <div class="pub-authors">Novoa E*, Parracho T*, et al; Nogueiras R; <strong>Riobello C</strong> (5/34). 2026.</div>
-            <span class="pub-journal pj-gold">Cell Metabolism — In press</span>
-          </div>
-          <div class="pub">
-            <div class="pub-title">Neddylation orchestrates the transcriptional and post‑transcriptional program driving axonal Schwann cell myelination.</div>
-            <div class="pub-authors">Ayuso‑García P, et al; Woodhoo A; <strong>Riobello C</strong> (8/43). 2024.</div>
-            <span class="pub-journal pj-teal">Science Advances</span> <a href="https://doi.org/10.1126/sciadv.adm7600" style="font-size:12px">doi ↗</a>
+            <div class="pub-title">The weight-loss-independent hepatoprotective benefits of semaglutide are orchestrated by intrahepatic sinusoidal endothelial GLP-1 receptors</div>
+            <div class="pub-auth">González-Rellán MJ, <b>Riobello C</b> (2/10), Fang S, et al; Varela-Rey M, Drucker DJ. 2026</div>
+            <div class="pub-line"><span class="pub-j">Cell Metabolism · 38(7):1334</span><a class="pub-doi" href="https://doi.org/10.1016/j.cmet.2026.03.011">doi ↗</a></div>
           </div>
           <div class="pub">
-            <div class="pub-title">p63 controls metabolic activation of hepatic stellate cells and fibrosis via HER2‑ACC1.</div>
-            <div class="pub-authors">Fondevila MF, et al; Nogueiras R; <strong>Riobello C</strong> (9/30). 2024.</div>
-            <span class="pub-journal pj-coral">Cell Reports Medicine</span> <a href="https://doi.org/10.1016/j.xcrm.2024.101401" style="font-size:12px">doi ↗</a>
+            <div class="pub-title">Lack of PCK1 in hepatic stellate cells causes liver fibrosis in MASLD by fueling the TCA cycle and increasing glycolysis</div>
+            <div class="pub-auth">Novoa E*, Parracho T*, et al; Nogueiras R; <b>Riobello C</b> (5/34). 2026</div>
+            <div class="pub-line"><span class="pub-j">Cell Metabolism · in press</span></div>
           </div>
           <div class="pub">
-            <div class="pub-title">NGS reveals remarkable genetic stability in primary and recurrent intestinal‑type sinonasal adenocarcinoma.</div>
-            <div class="pub-authors"><strong>Riobello C</strong> (1/13), Sánchez‑Fernández P, et al. 2024.</div>
-            <span class="pub-journal pj-lavender">Head &amp; Neck</span> <a href="https://doi.org/10.1002/hed.27694" style="font-size:12px">doi ↗</a>
+            <div class="pub-title">Neddylation orchestrates the transcriptional and post-transcriptional program driving axonal Schwann cell myelination</div>
+            <div class="pub-auth">Ayuso-García P, et al; Woodhoo A; <b>Riobello C</b> (8/43). 2024</div>
+            <div class="pub-line"><span class="pub-j">Science Advances</span><a class="pub-doi" href="https://doi.org/10.1126/sciadv.adm7600">doi ↗</a></div>
           </div>
           <div class="pub">
-            <div class="pub-title">Neddylation of phosphoenolpyruvate carboxykinase 1 controls glucose metabolism.</div>
-            <div class="pub-authors">Gonzalez‑Rellan MJ, et al; Nogueiras R; <strong>Riobello C</strong> (12/28). 2023.</div>
-            <span class="pub-journal pj-gold">Cell Metabolism</span> <a href="https://doi.org/10.1016/j.cmet.2023.07.003" style="font-size:12px">doi ↗</a>
+            <div class="pub-title">p63 controls metabolic activation of hepatic stellate cells and fibrosis via an HER2-ACC1 pathway</div>
+            <div class="pub-auth">Fondevila MF, et al; Nogueiras R; <b>Riobello C</b> (9/30). 2024</div>
+            <div class="pub-line"><span class="pub-j">Cell Reports Medicine</span><a class="pub-doi" href="https://doi.org/10.1016/j.xcrm.2024.101401">doi ↗</a></div>
           </div>
-          <button class="toggle-btn" onclick="toggleSection('pubs-more')">Show 5 more ▾</button>
-          <div id="pubs-more" class="toggle-content">
+          <div class="pub">
+            <div class="pub-title">NGS reveals remarkable genetic stability in primary and recurrent intestinal-type sinonasal adenocarcinoma</div>
+            <div class="pub-auth"><b>Riobello C</b> (1/13), Sánchez-Fernández P, et al. 2024</div>
+            <div class="pub-line"><span class="fa">1st author</span><span class="pub-j">Head &amp; Neck</span><a class="pub-doi" href="https://doi.org/10.1002/hed.27694">doi ↗</a></div>
+          </div>
+          <div class="pub">
+            <div class="pub-title">Neddylation of phosphoenolpyruvate carboxykinase 1 controls glucose metabolism</div>
+            <div class="pub-auth">González-Rellán MJ, et al; Nogueiras R; <b>Riobello C</b> (12/28). 2023</div>
+            <div class="pub-line"><span class="pub-j">Cell Metabolism</span><a class="pub-doi" href="https://doi.org/10.1016/j.cmet.2023.07.003">doi ↗</a></div>
+          </div>
+
+          <div class="fold" id="pubFold">
             <div class="pub">
-              <div class="pub-title">Aberrant Signaling Pathways in Sinonasal Intestinal‑Type Adenocarcinoma.</div>
-              <div class="pub-authors"><strong>Riobello C</strong> (1/11), et al. 2021.</div>
-              <span class="pub-journal pj-teal">Cancers</span> <a href="https://doi.org/10.3390/cancers13195022" style="font-size:12px">doi ↗</a>
+              <div class="pub-title">Aberrant signaling pathways in sinonasal intestinal-type adenocarcinoma</div>
+              <div class="pub-auth"><b>Riobello C</b> (1/11), et al. 2021</div>
+              <div class="pub-line"><span class="fa">1st author</span><span class="pub-j">Cancers</span><a class="pub-doi" href="https://doi.org/10.3390/cancers13195022">doi ↗</a></div>
             </div>
             <div class="pub">
-              <div class="pub-title">Intragenic NF1 deletions in sinonasal mucosal malignant melanoma.</div>
-              <div class="pub-authors"><strong>Riobello C*</strong> (1/11), Casanueva‑Muruais R*, et al. 2021.</div>
-              <span class="pub-journal pj-lavender">Pigment Cell &amp; Melanoma Res.</span> <a href="https://doi.org/10.1111/pcmr.13015" style="font-size:12px">doi ↗</a>
+              <div class="pub-title">Intragenic NF1 deletions in sinonasal mucosal malignant melanoma</div>
+              <div class="pub-auth"><b>Riobello C*</b> (1/11), Casanueva-Muruais R*, et al. 2021</div>
+              <div class="pub-line"><span class="fa">1st author</span><span class="pub-j">Pigment Cell &amp; Melanoma Res.</span><a class="pub-doi" href="https://doi.org/10.1111/pcmr.13015">doi ↗</a></div>
             </div>
             <div class="pub">
-              <div class="pub-title">NGS for identification of actionable gene mutations in intestinal‑type sinonasal adenocarcinoma.</div>
-              <div class="pub-authors">Sánchez‑Fernández P*, <strong>Riobello C*</strong> (2/11), et al. 2021.</div>
-              <span class="pub-journal pj-coral">Scientific Reports</span> <a href="https://doi.org/10.1038/s41598-020-80242-z" style="font-size:12px">doi ↗</a>
+              <div class="pub-title">NGS for identification of actionable gene mutations in intestinal-type sinonasal adenocarcinoma</div>
+              <div class="pub-auth">Sánchez-Fernández P*, <b>Riobello C*</b> (2/11), et al. 2021</div>
+              <div class="pub-line"><span class="fa">co-first</span><span class="pub-j">Scientific Reports</span><a class="pub-doi" href="https://doi.org/10.1038/s41598-020-80242-z">doi ↗</a></div>
             </div>
             <div class="pub">
-              <div class="pub-title">EGFR mutation and HPV infection in sinonasal inverted papilloma and squamous cell carcinoma.</div>
-              <div class="pub-authors">N.Cabal V, et al; <strong>Riobello C</strong> (5/12). 2020.</div>
-              <span class="pub-journal pj-teal">Rhinology</span> <a href="https://doi.org/10.4193/Rhin19.371" style="font-size:12px">doi ↗</a>
+              <div class="pub-title">EGFR mutation and HPV infection in sinonasal inverted papilloma and squamous cell carcinoma</div>
+              <div class="pub-auth">N. Cabal V, et al; <b>Riobello C</b> (5/12). 2020</div>
+              <div class="pub-line"><span class="pub-j">Rhinology</span><a class="pub-doi" href="https://doi.org/10.4193/Rhin19.371">doi ↗</a></div>
             </div>
             <div class="pub">
-              <div class="pub-title">IDH2 mutation analysis in undifferentiated and poorly differentiated sinonasal carcinomas.</div>
-              <div class="pub-authors"><strong>Riobello C</strong> (1/12), et al. 2019.</div>
-              <span class="pub-journal pj-gold">Am. J. Surg. Pathology</span> <a href="https://doi.org/10.1097/PAS.0000000000001420" style="font-size:12px">doi ↗</a>
+              <div class="pub-title">IDH2 mutation analysis in undifferentiated and poorly differentiated sinonasal carcinomas</div>
+              <div class="pub-auth"><b>Riobello C</b> (1/12), et al. 2019</div>
+              <div class="pub-line"><span class="fa">1st author</span><span class="pub-j">Am. J. Surgical Pathology</span><a class="pub-doi" href="https://doi.org/10.1097/PAS.0000000000001420">doi ↗</a></div>
             </div>
           </div>
-        </div>
+          <button class="more" data-fold="pubFold">Show 5 more ▾</button>
+        </section>
 
         <!-- PROJECTS -->
-        <div class="card stagger-5">
-          <div class="card-header"><div class="card-dot dot-gold"></div><h2>Research Projects</h2></div>
-          <div class="proj-item"><h3>ZFHX4 in Malignant Peripheral Nerve Sheath Tumors</h3><div class="proj-meta"><span>2025–2029</span><span>AECC</span><span>PI: Woodhoo A.</span></div><span class="proj-badge pb-priv">Foundation</span></div>
-          <div class="proj-item"><h3>PlasticMito — Mitochondrial plasticity in Schwann cell metabolic adaptation</h3><div class="proj-meta"><span>2025–2028</span><span>Generación de Conocimiento</span></div><span class="proj-badge pb-nat">National</span></div>
-          <div class="proj-item"><h3>RBP‑fibroliver — TGF‑β RBPome &amp; splicing in hepatic stellate cells</h3><div class="proj-meta"><span>2024–2027</span><span>Generación de Conocimiento</span></div><span class="proj-badge pb-nat">National</span></div>
-          <div class="proj-item"><h3>Targeting lncRNAs in Cholangiocarcinoma</h3><div class="proj-meta"><span>2024–2027</span><span>AECC</span></div><span class="proj-badge pb-priv">Foundation</span></div>
-          <div class="proj-item"><h3>RBP‑ReguNet — Deconstructing RNA‑RBP regulatory networks</h3><div class="proj-meta"><span>2023–2027</span><span>HORIZON MSCA</span></div><span class="proj-badge pb-eu">EU</span></div>
-          <button class="toggle-btn" onclick="toggleSection('proj-more')">Show 7 more ▾</button>
-          <div id="proj-more" class="toggle-content">
-            <div class="proj-item"><h3>GeneControl — Consolidación GRC (Xunta de Galicia)</h3><div class="proj-meta"><span>2023–2026</span></div><span class="proj-badge pb-nat">Regional</span></div>
-            <div class="proj-item"><h3>AP‑1 transcription factors in Schwann cell demyelination and nerve repair</h3><div class="proj-meta"><span>2023–2026</span><span>MICINN</span></div><span class="proj-badge pb-nat">National</span></div>
-            <div class="proj-item"><h3>MyeRIBO — Translational Control of Myelination by Specialized Ribosomes</h3><div class="proj-meta"><span>2020–2025</span><span>ERC</span></div><span class="proj-badge pb-eu">EU</span></div>
-            <div class="proj-item"><h3>Neddylation in traumatic brain injury</h3><div class="proj-meta"><span>2022–2024</span><span>Fundación Mutua Madrileña</span></div><span class="proj-badge pb-priv">Foundation</span></div>
-            <div class="proj-item"><h3>Sinonasal tumor classification via DNA methylation &amp; RNA expression</h3><div class="proj-meta"><span>2020–2022</span><span>ISCIII</span></div><span class="proj-badge pb-nat">National</span></div>
-            <div class="proj-item"><h3>PCTI Asturias Research Group (FEDER co‑funded)</h3><div class="proj-meta"><span>2019–2020</span></div><span class="proj-badge pb-nat">Regional</span></div>
-            <div class="proj-item"><h3>Genetic alterations in sinonasal tumors as therapeutic targets</h3><div class="proj-meta"><span>2018–2020</span><span>AECC</span></div><span class="proj-badge pb-priv">Foundation</span></div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-4.6 8.3A1.8 1.8 0 0 0 7 20h10a1.8 1.8 0 0 0 1.6-2.7L14 9V3"/><path d="M7.4 15h9.2"/></svg>Research Projects</h2><span class="blk-count">12 funded</span></div>
+          <div class="row"><h3>ZFHX4 in malignant peripheral nerve sheath tumors</h3><div class="m"><span>2025–2029</span><span>AECC</span><span>PI Woodhoo A.</span></div><span class="tag">Foundation</span></div>
+          <div class="row"><h3>PlasticMito · mitochondrial plasticity in Schwann cell metabolic adaptation</h3><div class="m"><span>2025–2028</span><span>Generación de Conocimiento</span></div><span class="tag">National</span></div>
+          <div class="row"><h3>RBP-fibroliver · TGF-β RBPome &amp; splicing in hepatic stellate cells</h3><div class="m"><span>2024–2027</span><span>Generación de Conocimiento</span></div><span class="tag">National</span></div>
+          <div class="row"><h3>Targeting lncRNAs in cholangiocarcinoma</h3><div class="m"><span>2024–2027</span><span>AECC</span></div><span class="tag">Foundation</span></div>
+          <div class="row"><h3>RBP-ReguNet · deconstructing RNA–RBP regulatory networks</h3><div class="m"><span>2023–2027</span><span>HORIZON MSCA</span></div><span class="tag eu">EU</span></div>
+          <div class="fold" id="projFold">
+            <div class="row"><h3>GeneControl · Consolidación GRC</h3><div class="m"><span>2023–2026</span><span>Xunta de Galicia</span></div><span class="tag">Regional</span></div>
+            <div class="row"><h3>AP-1 transcription factors in Schwann cell demyelination and nerve repair</h3><div class="m"><span>2023–2026</span><span>MICINN</span></div><span class="tag">National</span></div>
+            <div class="row"><h3>MyeRIBO · translational control of myelination by specialized ribosomes</h3><div class="m"><span>2020–2025</span><span>ERC</span></div><span class="tag eu">EU</span></div>
+            <div class="row"><h3>Neddylation in traumatic brain injury</h3><div class="m"><span>2022–2024</span><span>Fundación Mutua Madrileña</span></div><span class="tag">Foundation</span></div>
+            <div class="row"><h3>Sinonasal tumor classification via DNA methylation &amp; RNA expression</h3><div class="m"><span>2020–2022</span><span>ISCIII</span></div><span class="tag">National</span></div>
+            <div class="row"><h3>PCTI Asturias Research Group</h3><div class="m"><span>2019–2020</span><span>FEDER co-funded</span></div><span class="tag">Regional</span></div>
+            <div class="row"><h3>Genetic alterations in sinonasal tumors as therapeutic targets</h3><div class="m"><span>2018–2020</span><span>AECC</span></div><span class="tag">Foundation</span></div>
           </div>
-        </div>
+          <button class="more" data-fold="projFold">Show 7 more ▾</button>
+        </section>
 
         <!-- CONFERENCES -->
-        <div class="card stagger-7">
-          <div class="card-header"><div class="card-dot dot-lavender"></div><h2>Conferences</h2></div>
-          <div class="conf-item"><h3>scRNA-seq reveals that metabolic syndrome alters cell cycle progression after partial hepatectomy</h3><div class="conf-meta">2025 · XV Symposium on Bioinformatics (JBI2025), CNB‑CSIC / CNIO</div></div>
-          <div class="conf-item"><h3>Alternative Splicing as a Gene Control Mechanism in Schwann Cell Functions</h3><div class="conf-meta">2024 · 1er Congreso SEBiBC</div></div>
-          <div class="conf-item"><h3>Single‑cell transcriptomics reveals metabolic adaptation during liver regeneration</h3><div class="conf-meta">2023 · 48 Congreso AEEH</div></div>
-          <button class="toggle-btn" onclick="toggleSection('conf-more')">Show more ▾</button>
-          <div id="conf-more" class="toggle-content">
-            <div class="conf-item"><h3>Metabolic adaptation as an essential requirement for liver regeneration</h3><div class="conf-meta">2022 · 1st CiMUS Symposium &amp; Single Cell Genomics Symposium (CRG)</div></div>
-            <div class="conf-item"><h3>NGS for screening of clinically actionable mutations in intestinal‑type sinonasal adenocarcinoma</h3><div class="conf-meta">2019 · AACR Annual Meeting, USA</div></div>
-            <div class="conf-item"><h3>PD‑L1 expression as immunotherapeutic target in sinonasal cancer</h3><div class="conf-meta">2017 · Genes &amp; Cancer Annual Meeting, UK</div></div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="10" rx="3"/><path d="M6 11a6 6 0 0 0 12 0"/><path d="M12 17v4M9 21h6"/></svg>Conferences</h2></div>
+          <div class="row"><h3>scRNA-seq reveals that metabolic syndrome alters cell cycle progression after partial hepatectomy</h3><div class="m"><span>2025</span><span>XV Symp. Bioinformatics (JBI2025), CNB-CSIC / CNIO</span></div></div>
+          <div class="row"><h3>Alternative splicing as a gene control mechanism in Schwann cell functions</h3><div class="m"><span>2024</span><span>1er Congreso SEBiBC</span></div></div>
+          <div class="row"><h3>Single-cell transcriptomics reveals metabolic adaptation during liver regeneration</h3><div class="m"><span>2023</span><span>48 Congreso AEEH</span></div></div>
+          <div class="fold" id="confFold">
+            <div class="row"><h3>Metabolic adaptation as an essential requirement for liver regeneration</h3><div class="m"><span>2022</span><span>1st CiMUS Symposium · Single Cell Genomics Symposium (CRG)</span></div></div>
+            <div class="row"><h3>NGS for screening of clinically actionable mutations in intestinal-type sinonasal adenocarcinoma</h3><div class="m"><span>2019</span><span>AACR Annual Meeting, USA</span></div></div>
+            <div class="row"><h3>PD-L1 expression as immunotherapeutic target in sinonasal cancer</h3><div class="m"><span>2017</span><span>Genes &amp; Cancer Annual Meeting, UK</span></div></div>
           </div>
-        </div>
+          <button class="more" data-fold="confFold">Show 3 more ▾</button>
+        </section>
 
         <!-- SUPERVISION -->
-        <div class="card stagger-9">
-          <div class="card-header"><div class="card-dot dot-teal"></div><h2>Supervision</h2></div>
-          <ul class="compact-list">
-            <li><span class="cl-label cl-phd">PhD</span> Alternative splicing in Schwann cell development &amp; pathology. USC. Exp. 2028.</li>
-            <li><span class="cl-label cl-msc">MSc</span> Alternative splicing of Myo6 in Schwann cell functions. USC. 02/2026.</li>
-            <li><span class="cl-label cl-phd">PhD</span> Computational analyses in liver diseases. USC. Exp. 2026.</li>
-            <li><span class="cl-label cl-msc">MSc</span> scRNA‑seq of Schwann cells in diabetic neuropathy. VIU. 10/2025.</li>
-            <li><span class="cl-label cl-bsc">BSc</span> Schwann cell transcriptomics in diabetic neuropathy: mitochondrial function. USC. 07/2024.</li>
-            <li><span class="cl-label cl-bsc">BSc</span> lncRNA Dnm3os in cholestatic liver injury. USC. 07/2024.</li>
-            <li><span class="cl-label cl-msc">MSc</span> UBAP2L &amp; DDX56 in malignant peripheral nerve sheath tumors. USC. 07/2024.</li>
-            <li><span class="cl-label cl-msc">MSc</span> Neddylation &amp; alternative splicing in Schwann cell myelination. UDC. 07/2023.</li>
-            <li><span class="cl-label cl-msc">MSc</span> Mapping the cellular landscape of the regenerating liver. ISCIII. 01/2023.</li>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M16 5.2a3 3 0 0 1 0 5.6M20.5 20a5.5 5.5 0 0 0-4-5.3"/></svg>Supervision</h2><span class="blk-count">8 theses</span></div>
+          <ul class="sup">
+            <li><span class="deg">PHD</span>Alternative splicing in Schwann cell development &amp; pathology · USC · exp. 2028</li>
+            <li><span class="deg">MSC</span>Alternative splicing of Myo6 in Schwann cell functions · USC · 02/2026</li>
+            <li><span class="deg">PHD</span>Computational analyses in liver diseases · USC · exp. 2026</li>
+            <li><span class="deg">MSC</span>scRNA-seq of Schwann cells in diabetic neuropathy · VIU · 10/2025</li>
+            <li><span class="deg">BSC</span>Schwann cell transcriptomics in diabetic neuropathy: mitochondrial function · USC · 07/2024</li>
+            <li><span class="deg">BSC</span>lncRNA Dnm3os in cholestatic liver injury · USC · 07/2024</li>
+            <li><span class="deg">MSC</span>UBAP2L &amp; DDX56 in malignant peripheral nerve sheath tumors · USC · 07/2024</li>
+            <li><span class="deg">MSC</span>Neddylation &amp; alternative splicing in Schwann cell myelination · UDC · 07/2023</li>
           </ul>
-        </div>
+        </section>
       </main>
 
-      <!-- RIGHT COLUMN -->
+      <!-- ===== ASIDE ===== -->
       <aside>
-        <div class="card stagger-2">
-          <div class="card-header"><div class="card-dot dot-teal"></div><h2>About</h2></div>
-          <p class="about-text">Bioinformatician and molecular biologist with a multidisciplinary profile integrating <strong>molecular biology</strong>, <strong>human genetics</strong> and <strong>advanced computational transcriptomics</strong>. My research spans four lines: genetic determinants of metabolic disease, molecular genomics of sinonasal cancers, gene regulatory mechanisms in peripheral nerve disorders, and systems‑level regulation in liver disease. Expert in NGS data analysis, alternative splicing, pipeline development and multi‑omics integration.</p>
-        </div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-4 10 4-10 4z"/><path d="M6 10v5c0 1.4 2.7 2.6 6 2.6s6-1.2 6-2.6v-5"/><path d="M22 8.4V14"/></svg>Education</h2></div>
+          <div class="edu"><h3>MSc Advanced Bioinformatics</h3><div class="m">2024 · Univ. Pablo de Olavide</div></div>
+          <div class="edu"><h3>PhD Biomedicine &amp; Molecular Oncology</h3><div class="m">2016–2021 · Univ. de Oviedo</div><div class="note">Summa Cum Laude · Extraordinary Award</div></div>
+          <div class="edu"><h3>MSc Biomedicine &amp; Molecular Oncology</h3><div class="m">2016 · Univ. de Oviedo</div></div>
+          <div class="edu"><h3>BSc Biology</h3><div class="m">2015 · Univ. de Oviedo</div></div>
+          <div class="edu"><h3>Cert. Genetic Diagnosis Techniques</h3><div class="m">2015 · Universitat de València</div></div>
+        </section>
 
-        <div class="card stagger-4">
-          <div class="card-header"><div class="card-dot dot-lavender"></div><h2>Education</h2></div>
-          <div class="sidebar-item"><h3>MSc Advanced Bioinformatics</h3><div class="si-meta">2024 · Universidad Pablo de Olavide</div></div>
-          <div class="sidebar-item"><h3>PhD Biomedicine &amp; Molecular Oncology</h3><div class="si-meta">2016–2021 · Universidad de Oviedo</div><div class="si-note">Summa Cum Laude · Extraordinary Award</div></div>
-          <div class="sidebar-item"><h3>MSc Biomedicine &amp; Molecular Oncology</h3><div class="si-meta">2016 · Universidad de Oviedo</div></div>
-          <div class="sidebar-item"><h3>BSc Biology</h3><div class="si-meta">2015 · Universidad de Oviedo</div></div>
-          <div class="sidebar-item"><h3>Certificate in Genetic Diagnosis Techniques</h3><div class="si-meta">2015 · Universitat de València</div></div>
-        </div>
-
-        <div class="card stagger-6">
-          <div class="card-header"><div class="card-dot dot-coral"></div><h2>Skills</h2></div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4"/><path d="M16 8l4 4-4 4"/><path d="M13.5 6l-3 12"/></svg>Skills</h2></div>
           <div class="chips">
-            <span class="chip">RNA‑seq</span><span class="chip">scRNA‑seq</span><span class="chip">ChIP‑seq</span>
-            <span class="chip">Alternative splicing</span><span class="chip">VAST‑TOOLS</span><span class="chip">rMATS</span>
-            <span class="chip">MATT</span>
-            <span class="chip">DESeq2</span><span class="chip">limma</span><span class="chip">Seurat</span>
-            <span class="chip">CellChat</span><span class="chip">Variant calling</span><span class="chip">nf‑core</span>
-            <span class="chip">HPC / Slurm</span><span class="chip">R</span><span class="chip">Python</span>
-            <span class="chip">Bash</span><span class="chip">qPCR</span><span class="chip">Sanger</span>
-            <span class="chip">NGS library prep</span>
+            <span class="chip">RNA-seq</span><span class="chip">scRNA-seq</span><span class="chip">ChIP-seq</span>
+            <span class="chip">Alt. splicing</span><span class="chip">VAST-TOOLS</span><span class="chip">rMATS</span><span class="chip">MATT</span>
+            <span class="chip">DESeq2</span><span class="chip">limma</span><span class="chip">Seurat</span><span class="chip">CellChat</span>
+            <span class="chip">Variant calling</span><span class="chip">nf-core</span><span class="chip">HPC / Slurm</span>
+            <span class="chip">R</span><span class="chip">Python</span><span class="chip">Bash</span>
+            <span class="chip">qPCR</span><span class="chip">Sanger</span><span class="chip">NGS library prep</span>
           </div>
-        </div>
+        </section>
 
-        <div class="card stagger-8">
-          <div class="card-header"><div class="card-dot dot-gold"></div><h2>Awards &amp; Fellowships</h2></div>
-          <div class="award"><div class="award-name">National Award — Best Doctoral Thesis in Basic Medical Sciences</div><div class="award-detail">Royal Academy of Medicine of Spain, 2024</div></div>
-          <div class="award"><div class="award-name">Extraordinary PhD Award</div><div class="award-detail">University of Oviedo, 2022</div></div>
-          <div class="award"><div class="award-name">Margarita Salas Postdoctoral Fellowship</div><div class="award-detail">2023–2024</div></div>
-          <div class="award"><div class="award-name">EMBO Short‑Term Fellowship</div><div class="award-detail">Uniklinik Köln, 2020</div></div>
-          <div class="award"><div class="award-name">Erasmus+ Traineeship</div><div class="award-detail">CEITEC, Masaryk University, 2016</div></div>
-          <div class="award"><div class="award-name">FUO Mobility Grant</div><div class="award-detail">International stay support</div></div>
-        </div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.5V7a3 3 0 0 0 3 3M16 5.5H18.5V7a3 3 0 0 1-3 3"/><path d="M10 12.8V16h4v-3.2"/><path d="M8.5 20h7M10 20l.6-4M14 20l-.6-4"/></svg>Awards &amp; Fellowships</h2></div>
+          <div class="award"><div class="an">Margarita Salas Postdoctoral Fellowship</div><div class="ad">2023–2024</div></div>
+          <div class="award star"><div class="an">National Award — Best Doctoral Thesis in Basic Medical Sciences</div><div class="ad">Royal Academy of Medicine of Spain · 2024</div></div>
+          <div class="award"><div class="an">Extraordinary PhD Award</div><div class="ad">Univ. of Oviedo · 2022</div></div>
+          <div class="award"><div class="an">EMBO Short-Term Fellowship</div><div class="ad">Uniklinik Köln · 2020</div></div>
+          <div class="award"><div class="an">Erasmus+ Traineeship</div><div class="ad">CEITEC, Masaryk University · 2016</div></div>
+          <div class="award"><div class="an">FUO Mobility Grant</div><div class="ad">International stay support</div></div>
+        </section>
 
-        <div class="card stagger-10">
-          <div class="card-header"><div class="card-dot dot-teal"></div><h2>Networks &amp; Consortia</h2></div>
-          <div class="net-item"><div class="net-icon" style="background:var(--accent-1)"></div><div><div class="net-name">MSCA Doctoral Network RBP‑ReguNet</div><div class="net-detail">HORIZON‑TMA · 2023–2027</div></div></div>
-          <div class="net-item"><div class="net-icon" style="background:var(--accent-4)"></div><div><div class="net-name">COST Action INFLAMomx</div><div class="net-detail">CA24166</div></div></div>
-        </div>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.4"/><circle cx="18" cy="6" r="2.4"/><circle cx="18" cy="18" r="2.4"/><path d="M8.1 10.9L15.9 7.1M8.1 13.1l7.8 3.8"/></svg>Networks &amp; Consortia</h2></div>
+          <div class="net"><div class="nn">MSCA Doctoral Network RBP-ReguNet</div><div class="nd">HORIZON-TMA · 2023–2027</div></div>
+          <div class="net"><div class="nn">COST Action INFLAMomx</div><div class="nd">CA24166</div></div>
+        </section>
 
-        <div class="card stagger-10">
-          <div class="card-header"><div class="card-dot dot-coral"></div><h2>Languages</h2></div>
-          <div class="badges">
-            <span class="badge badge-teal">Spanish (native)</span>
-            <span class="badge badge-coral">English (C1)</span>
-            <span class="badge badge-gold">Portuguese (basic)</span>
+        <section class="blk rise">
+          <div class="blk-head"><h2><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.6 2.4 2.6 15.6 0 18M12 3c-2.6 2.4-2.6 15.6 0 18"/></svg>Languages</h2></div>
+          <div class="langs">
+            <div><div class="lang"><span class="lb">Spanish</span><span class="lv">native</span></div><div class="lbar"><span style="width:100%"></span></div></div>
+            <div><div class="lang"><span class="lb">English</span><span class="lv">C1</span></div><div class="lbar"><span style="width:80%"></span></div></div>
+            <div><div class="lang"><span class="lb">Portuguese</span><span class="lv">basic</span></div><div class="lbar"><span style="width:35%"></span></div></div>
           </div>
-        </div>
+        </section>
       </aside>
     </div>
 
     <footer>
-      <div class="foot-bar"></div>
-      © <span id="year"></span> Cristina Riobello Suárez · Built with GitHub Pages
+      <span>© <span id="yr"></span> Cristina Riobello Suárez</span>
+      <span>Set in Fraunces &amp; IBM Plex · hosted on GitHub Pages</span>
     </footer>
   </div>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    function toggleSection(id) {
-      const el = document.getElementById(id);
-      const btn = el.previousElementSibling;
-      el.classList.toggle('open');
-      if (el.classList.contains('open')) {
-        btn.textContent = btn.textContent.replace('▾','▴').replace(/Show (\d+ )?more/,'Show fewer');
-      } else {
-        btn.textContent = btn.textContent.replace('▴','▾').replace('Show fewer','Show more');
-      }
-    }
-    if (window.matchMedia('(prefers-color-scheme: light)').matches) document.body.classList.add('light');
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // Theme: respect system, allow manual toggle, persist if storage available
+    (function(){
+      var root = document.documentElement, btn = document.getElementById('themeBtn');
+      var saved = null;
+      try { saved = localStorage.getItem('cv-theme'); } catch(e){}
+      var dark = saved ? saved === 'dark'
+                       : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      apply(dark);
+      btn.addEventListener('click', function(){ dark = !dark; apply(dark);
+        try { localStorage.setItem('cv-theme', dark ? 'dark' : 'light'); } catch(e){} });
+      function apply(d){ root.classList.toggle('dark', d); btn.textContent = d ? 'Light' : 'Dark'; }
+    })();
+
+    // Staggered reveal on load
+    (function(){
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      document.querySelectorAll('.rise').forEach(function(el,i){
+        el.style.animationDelay = (i*0.06)+'s';
+      });
+    })();
+
+    // Show more / fewer
+    document.querySelectorAll('.more').forEach(function(btn){
+      var label = btn.textContent;
+      btn.addEventListener('click', function(){
+        var open = document.getElementById(btn.dataset.fold).classList.toggle('open');
+        btn.textContent = open ? 'Show fewer ▴' : label;
+      });
+    });
   </script>
 </body>
 </html>
